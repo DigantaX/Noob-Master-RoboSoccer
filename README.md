@@ -224,10 +224,6 @@ python training/plots.py --runs ppo_full_bc_s0,ppo_full_bc_s1,ppo_full_bc_s2 --s
 
 Each checkpoint is evaluated against all four baselines. This adds roughly 2,000 matches. The standard plot script plots stage-2 BC+PPO runs and scratch training data; the checkpoint panel summarizes the specified BC+PPO runs. It also includes a self-play training series when available. A report-specific version excluding self-play or changing the layout requires its own plotting code; the standard command need not reproduce the exact appearance of the typeset paper figure.
 
-### Additional report diagnostics
-
-The revised report describes a separate 6,000-call deployment profile and controlled-shot diagnostic (300 trials per condition). The scripts and raw trial/profile results for those two diagnostics were not present in the original repository ZIP or the verified-results ZIP reviewed for this README. They are separate from the 1,080-match protocol above. The supplied commands reproduce the baseline, round-robin, behavior and learning-curve experiments, not those two additional diagnostics. Include their original scripts, invocation commands, configurations, and raw outputs if retaining those measurements in the final report; otherwise qualify or omit the unsupported numbers. The archived replays are included.
-
 ## 5. Model and training configuration
 
 Each robot receives an 81-dimensional input: 25 flattened observation and identity features, 28 kick-preview features, eight relative-position features, ten ball-flight features, and ten possession and zone features. The shared actor has two 128-unit tanh layers and nine output logits (28,169 trainable parameters). A separate scalar critic is used in PPO. At deployment, the actor selects the largest valid logit and suppresses kicks when the robot does not possess the ball.

@@ -1,0 +1,32 @@
+{
+ "args": {
+  "out": "/home/claude/repo/models/bc",
+  "rounds": 3,
+  "steps": 40000,
+  "epochs": 12,
+  "lr": 0.001,
+  "seed": 0,
+  "hidden": 128,
+  "feature_set": "full"
+ },
+ "rounds": [
+  {
+   "round": 0,
+   "samples": 80000,
+   "holdout_accuracy": 0.9138749837875366,
+   "seconds": 16.0
+  },
+  {
+   "round": 1,
+   "samples": 160000,
+   "holdout_accuracy": 0.9524375200271606,
+   "seconds": 31.3
+  },
+  {
+   "round": 2,
+   "samples": 240000,
+   "holdout_accuracy": 0.9696666598320007,
+   "seconds": 34.4
+  }
+ ]
+}

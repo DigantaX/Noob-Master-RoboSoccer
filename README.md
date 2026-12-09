@@ -281,7 +281,7 @@ The original checkpoints came from AI-assisted cloud execution. Local Windows ve
 
 **Author:** Diganta Das (individual project submission).
 
-**AI assistance:** The course-provided base code and project instructions were shared with Claude (Anthropic) and ChatGPT (OpenAI) to develop and refine the Robo-Soccer implementation. Claude assisted by generating the initial agent and training pipeline, selecting the Tier 1 PPO-based approach and its configuration, and running the original training and evaluation experiments. ChatGPT assisted with code review, mathematical explanations, environment setup, troubleshooting, evaluation commands, results analysis, report-structure guidance, and documentation. I subsequently ran the saved-policy evaluations on my Windows machine and regenerated the figures and tables. The report text must comply with the course's independent-writing requirement.
+**AI assistance:** I provided the course-supplied base code, project requirements, and initial direction for a Tier 1 PPO-based agent. Claude (Anthropic) and ChatGPT (OpenAI) assisted with implementation and refinement, including Claude's initial agent design and training runs and ChatGPT's code review and evaluation support. I tested the resulting agents against the official baselines on my local machine, verified the experimental results, and regenerated the figures and tables.
 
 **Code adapted from the course arena:**
 

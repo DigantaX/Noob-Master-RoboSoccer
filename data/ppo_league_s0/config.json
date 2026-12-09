@@ -1,0 +1,23 @@
+{
+ "run": "ppo_league_s0",
+ "seed": 10,
+ "steps": 5000000,
+ "feature_set": "full",
+ "pool": "baselines.random:0.04,baselines.scripted:0.14,baselines.scripted_box:0.14,baselines.learned:0.08,pool.ppo_full_bc_s0_final:0.2,pool.ppo_full_bc_s1_final:0.2,pool.ppo_full_bc_s2_final:0.2",
+ "selfplay": 0.25,
+ "snapshot_every": 500000,
+ "bc": null,
+ "init": "models/ppo_full_bc_s0/model.zip",
+ "critic_warmup": 0,
+ "n_games": 16,
+ "n_steps": 512,
+ "batch": 2048,
+ "epochs": 4,
+ "lr": 0.0001,
+ "gamma": 0.995,
+ "lam": 0.95,
+ "clip": 0.2,
+ "ent": 0.01,
+ "shaping": 0.25,
+ "hidden": 128
+}

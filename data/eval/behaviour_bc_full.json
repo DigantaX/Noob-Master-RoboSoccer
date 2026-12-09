@@ -1,0 +1,50 @@
+{
+ "baselines.scripted": {
+  "games": 10,
+  "goals_for": 40,
+  "goals_against": 33,
+  "mean_x_robot0": 9.9,
+  "mean_x_robot1": 0.1,
+  "possession": 0.484,
+  "kicks": {
+   "goal": 40,
+   "to_mate": 5,
+   "to_opponent": 15,
+   "rest": 0
+  },
+  "tackles_won": 290,
+  "tackles_failed": 317
+ },
+ "baselines.scripted_box": {
+  "games": 10,
+  "goals_for": 52,
+  "goals_against": 67,
+  "mean_x_robot0": 10.89,
+  "mean_x_robot1": 0.13,
+  "possession": 0.503,
+  "kicks": {
+   "goal": 52,
+   "to_mate": 0,
+   "to_opponent": 6,
+   "rest": 0
+  },
+  "tackles_won": 235,
+  "tackles_failed": 258
+ },
+ "baselines.learned": {
+  "games": 10,
+  "goals_for": 3,
+  "goals_against": 4,
+  "mean_x_robot0": 4.18,
+  "mean_x_robot1": 0.31,
+  "possession": 0.63,
+  "kicks": {
+   "goal": 3,
+   "to_mate": 152,
+   "to_opponent": 30,
+   "rest": 0
+  },
+  "tackles_won": 52,
+  "tackles_failed": 33
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "pairs": [
+  {
+   "team": "noob_master (league)",
+   "opponent": "bc+ppo s0",
+   "W": 14,
+   "D": 4,
+   "L": 2,
+   "GF": 133,
+   "GA": 83
+  },
+  {
+   "team": "noob_master (league)",
+   "opponent": "bc+ppo s1",
+   "W": 15,
+   "D": 2,
+   "L": 3,
+   "GF": 145,
+   "GA": 98
+  },
+  {
+   "team": "noob_master (league)",
+   "opponent": "bc+ppo s2",
+   "W": 16,
+   "D": 2,
+   "L": 2,
+   "GF": 145,
+   "GA": 80
+  },
+  {
+   "team": "noob_master (league)",
+   "opponent": "bc only",
+   "W": 20,
+   "D": 0,
+   "L": 0,
+   "GF": 162,
+   "GA": 12
+  },
+  {
+   "team": "noob_master (league)",
+   "opponent": "ppo scratch",
+   "W": 20,
+   "D": 0,
+   "L": 0,
+   "GF": 213,
+   "GA": 0
+  },
+  {
+   "team": "bc+ppo s0",
+   "opponent": "bc+ppo s1",
+   "W": 10,
+   "D": 2,
+   "L": 8,
+   "GF": 102,
+   "GA": 99
+  },
+  {
+   "team": "bc+ppo s0",
+   "opponent": "bc+ppo s2",
+   "W": 11,
+   "D": 2,
+   "L": 7,
+   "GF": 102,
+   "GA": 101
+  },
+  {
+   "team": "bc+ppo s0",
+   "opponent": "bc only",
+   "W": 20,
+   "D": 0,
+   "L": 0,
+   "GF": 172,
+   "GA": 7
+  },
+  {
+   "team": "bc+ppo s0",
+   "opponent": "ppo scratch",
+   "W": 20,
+   "D": 0,
+   "L": 0,
+   "GF": 193,
+   "GA": 0
+  },
+  {
+   "team": "bc+ppo s1",
+   "opponent": "bc+ppo s2",
+   "W": 9,
+   "D": 3,
+   "L": 8,
+   "GF": 97,
+   "GA": 99
+  },
+  {
+   "team": "bc+ppo s1",
+   "opponent": "bc only",
+   "W": 20,
+   "D": 0,
+   "L": 0,
+   "GF": 173,
+   "GA": 11
+  },
+  {
+   "team": "bc+ppo s1",
+   "opponent": "ppo scratch",
+   "W": 20,
+   "D": 0,
+   "L": 0,
+   "GF": 209,
+   "GA": 0
+  },
+  {
+   "team": "bc+ppo s2",
+   "opponent": "bc only",
+   "W": 20,
+   "D": 0,
+   "L": 0,
+   "GF": 149,
+   "GA": 9
+  },
+  {
+   "team": "bc+ppo s2",
+   "opponent": "ppo scratch",
+   "W": 19,
+   "D": 1,
+   "L": 0,
+   "GF": 192,
+   "GA": 0
+  },
+  {
+   "team": "bc only",
+   "opponent": "ppo scratch",
+   "W": 20,
+   "D": 0,
+   "L": 0,
+   "GF": 111,
+   "GA": 0
+  }
+ ],
+ "points": {
+  "noob_master (league)": 89.0,
+  "bc+ppo s0": 67.0,
+  "bc+ppo s1": 63.5,
+  "bc+ppo s2": 60.0,
+  "bc only": 20.0,
+  "ppo scratch": 0.5
+ }
+}

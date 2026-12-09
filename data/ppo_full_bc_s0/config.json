@@ -1,0 +1,23 @@
+{
+ "run": "ppo_full_bc_s0",
+ "seed": 0,
+ "steps": 5000000,
+ "feature_set": "full",
+ "pool": "baselines.random:0.1,baselines.scripted:0.35,baselines.scripted_box:0.25,baselines.learned:0.3",
+ "selfplay": 0.2,
+ "snapshot_every": 500000,
+ "bc": "models/bc/bc_policy.pt",
+ "init": null,
+ "critic_warmup": 100000,
+ "n_games": 16,
+ "n_steps": 512,
+ "batch": 2048,
+ "epochs": 4,
+ "lr": 0.0003,
+ "gamma": 0.995,
+ "lam": 0.95,
+ "clip": 0.2,
+ "ent": 0.01,
+ "shaping": 0.25,
+ "hidden": 128
+}

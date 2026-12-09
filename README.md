@@ -281,7 +281,9 @@ The original checkpoints came from AI-assisted cloud execution. Local Windows ve
 
 **Author:** Diganta Das (individual project submission).
 
-**AI assistance:** I provided the course-supplied base code, project requirements, and initial direction for a Tier 1 PPO-based agent. Claude (Anthropic) and ChatGPT (OpenAI) assisted with implementation and refinement, including Claude's initial agent design and training runs and ChatGPT's code review and evaluation support. I tested the resulting agents against the official baselines on my local machine, verified the experimental results, and regenerated the figures and tables.
+**AI assistance:** I provided the course-supplied base code, project requirements, and initial direction for a Tier 1 PPO-based agent. Claude (Anthropic) and ChatGPT (OpenAI) assisted with implementation and refinement, including Claude's initial agent design and training runs and ChatGPT's code review and evaluation support.
+
+I tested the resulting agents against the official baselines on my local machine, verified the experimental results, and regenerated the figures and tables.
 
 **Code adapted from the course arena:**
 

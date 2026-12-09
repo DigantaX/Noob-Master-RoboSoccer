@@ -1,0 +1,9 @@
+arena/
+__pycache__/
+*.pyc
+training/pool/*_[0-9]/
+training/pool/_ckpt_eval_*/
+
+.venv/
+.env
+*.pyc

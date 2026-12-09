@@ -1,0 +1,14 @@
+# Known versions from Windows evaluation; not a full environment lockfile.
+# See README for CPU PyTorch installation and original training versions.
+numpy==2.5.5
+gymnasium==1.4.0
+pettingzoo==1.28.0
+stable-baselines3==2.9.2
+supersuit==3.11.0
+imageio==2.38.2
+imageio-ffmpeg==0.8.2
+torch
+matplotlib
+scipy
+pandas
+pillow

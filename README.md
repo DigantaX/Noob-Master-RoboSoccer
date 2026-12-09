@@ -279,19 +279,9 @@ The original checkpoints came from AI-assisted cloud execution. Local Windows ve
 
 ## 8. AUTHORSHIP
 
-**Student and project submission:** Diganta Das. This is an individual project submission. The student performed the Windows environment setup, installed the official course arena, ran the smoke test and the saved-policy evaluation commands, reproduced baseline and internal comparisons and behavioral results, and regenerated the figures and tables on December 9, 2026. These evaluation activities are distinct from original implementation and training. Individual submission is subject to the instructor's approval under the project brief.
+**Author:** Diganta Das (individual project submission).
 
-**Original AI-assisted implementation and training:** As disclosed in the original repository README, the code in `teams/noob_master/` and `training/`, the initial README, and the original cloud training and evaluation runs were produced by Claude (Anthropic; identified in the original disclosure as Claude Fable 5.2) in a session on November 15, 2026. The tool selected the original feature representation, reward shaping, hyperparameters, opponent pools, cloning warm start and league continuation approach. The student's role should not be confused with independently writing all of that implementation or independently conducting the initial training runs.
-
-Original Claude prompts, retained from the source README:
-
-1. Provided the course files (`ai_project.zip`, `project_brief.pdf`, syllabus), asking "what's the final project about".
-2. "can u build the project/agent? go for it".
-3. Requested a complete repository in the brief's layout, allowed the tool to select the approach ("whatever wins", starting on Tier 1 with PPO), requested a fresh implementation, and chose the team name `noob_master`.
-
-**Subsequent AI assistance:** OpenAI ChatGPT assisted with repository inspection, mathematical explanations, interpretation of existing results, Windows/Anaconda setup and troubleshooting, commands for the reduced evaluation protocol, descriptive-statistics checks, report-structure guidance and draft review, and the preparation of this updated README. Representative requests included checking/running the supplied code, providing copy-paste Anaconda Prompt instructions, rerunning the existing models without additional training, checking the resulting ZIP, and documenting how to reproduce the experiments. A separate expanded three-seed experiment runner was proposed, but the documented Windows evaluation used the original repository scripts instead.
-
-The course permits AI-assisted code with disclosure, but requires the report text to be the student's own. This README documents coding and evaluation assistance; it does not certify the authorship of report prose. The student is responsible for ensuring that the final report and disclosure comply with the course policy and for being able to explain all submitted code and algorithms.
+**AI assistance:** The course-provided base code and project instructions were shared with Claude (Anthropic) and ChatGPT (OpenAI) to develop and refine the Robo-Soccer implementation. Claude assisted by generating the initial agent and training pipeline, selecting the Tier 1 PPO-based approach and its configuration, and running the original training and evaluation experiments. ChatGPT assisted with code review, mathematical explanations, environment setup, troubleshooting, evaluation commands, results analysis, report-structure guidance, and documentation. I subsequently ran the saved-policy evaluations on my Windows machine and regenerated the figures and tables. The report text must comply with the course's independent-writing requirement.
 
 **Code adapted from the course arena:**
 
